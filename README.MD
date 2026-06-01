@@ -23,7 +23,7 @@ NetSecure Auditor relies on core Python networking libraries along with the `psu
 1. Clone the project repository to your local machine:
 ```bash
 git clone [https://github.com/FaresMohamed6/NetSecure-Auditor.git](https://github.com/FaresMohamed6/NetSecure-Auditor.git)
-cd NetSecureAuditor
+cd NetSecure-Auditor
 
 2. Install the necessary external dependencies using the provided requirements file:
 '''bash
